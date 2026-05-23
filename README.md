@@ -1,35 +1,27 @@
-# Remotake site content pack
+# Liinkoo Site Update
 
-This package was prepared to help organize the website and blog workflow.
+## Estrutura recomendada
+Copie o conteúdo deste ZIP para a raiz do site/repositório.
 
-## Structure
+## Idiomas
+- Inglês padrão: `/index.html`, `/framework.html`, `/projects.html`, `/about.html`
+- Português: `/pt-br/index.html`, `/pt-br/framework.html`, `/pt-br/projects.html`, `/pt-br/about.html`
 
-- `.github/copilot-instructions.md` -> main Copilot instructions for the repo
-- `agents/bluecamel.agent.md` -> technical AI agent
-- `agents/blog-writer.agent.md` -> transforms raw notes into blog posts
-- `agents/site-editor.agent.md` -> incremental website editor
-- `agents/pt-en-localizer.agent.md` -> localization helper
-- `content/blog/` -> markdown posts
-- `assets/images/blog/` -> screenshots used by blog posts
+## Imagens e nomes esperados
+Coloque/mantenha estes arquivos em `assets/img/`:
+- `liinkoo-logo.jpg` — logo principal no menu e seções
+- `liinkoo-cover.png` — capa/hero do Framework
+- `liinkoo-mandala-en.png` — mandala 8 Sigma em inglês
+- `mandala-ptbr.jpg` — mandala 8 Sigma em português
+- `infinite-sales-funnel-en.png` — funil infinito em inglês
+- `funil-infinito-ptbr.jpg` — funil infinito em português
+- `liinkoo-ampersand.png` — evolução visual com &
+- `lia-character.png` — personagem LIA
 
-## Suggested flow
+## PDFs
+Coloque/mantenha estes arquivos em `docs/`:
+- `Liinkoo-Framework-8-Sigma-EN.pdf`
+- `Liinkoo-Framework-8-Sigma-PTBR.pdf`
 
-1. sync this pack into the repository
-2. review `.github/copilot-instructions.md`
-3. keep blog posts in `content/blog/`
-4. keep screenshots in `assets/images/blog/`
-5. use Blue Camel for technical reasoning and Blog Writer for post conversion
-
-## Suggested rsync from Windows to WSL
-
-Example:
-
-```bash
-rsync -avh "/mnt/c/Users/SEU_USUARIO/Downloads/remotake_site_pack/" ~/projects/netblue/
-```
-
-If you copy the pack inside the repo directly from WSL:
-
-```bash
-rsync -avh /mnt/data/remotake_site_pack/ ~/projects/netblue/
-```
+## Observação
+As páginas são estáticas e usam somente `assets/css/liinkoo.css`, sem dependência de Bootstrap.
